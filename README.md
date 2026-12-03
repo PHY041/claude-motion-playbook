@@ -59,3 +59,7 @@ This repo is our notes. **It stores no videos, no frames and no full prompts.** 
 ---
 
 Made by [Haoyang Pang](https://github.com/PHY041) ([Canlah AI](https://canlah.ai)). If this saved you an afternoon, a ⭐ helps others find it.
+
+---
+
+Built by Haoyang Pang, founder of [Canlah AI](https://canlah.ai/?utm_source=github&utm_medium=readme&utm_campaign=claude-motion-playbook).
